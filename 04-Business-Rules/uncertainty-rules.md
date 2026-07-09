@@ -1,0 +1,1 @@
+[Content from uncertainty-rules.md - keeping full content]

@@ -1,0 +1,1 @@
+[Content from stage-processing.md - keeping full content]

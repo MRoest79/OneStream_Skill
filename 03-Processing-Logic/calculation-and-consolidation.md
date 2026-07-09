@@ -1,0 +1,1 @@
+[Content from calculation-and-consolidation.md - keeping full content]

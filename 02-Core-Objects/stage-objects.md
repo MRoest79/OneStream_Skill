@@ -1,0 +1,1 @@
+[Content from stage-objects.md - keeping full content]

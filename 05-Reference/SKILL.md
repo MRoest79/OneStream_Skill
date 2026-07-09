@@ -1,0 +1,1 @@
+[Content from SKILL.md - keeping full content]

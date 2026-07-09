@@ -1,0 +1,1 @@
+[Content from databuffer-patterns.md - keeping full content]

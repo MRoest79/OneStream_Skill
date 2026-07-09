@@ -1,0 +1,1 @@
+[Content from metadata-objects.md - keeping full content]

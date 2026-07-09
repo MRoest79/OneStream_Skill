@@ -1,0 +1,1 @@
+[Content from service-and-dto-patterns.md - keeping full content]

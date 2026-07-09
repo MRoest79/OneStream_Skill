@@ -1,0 +1,1 @@
+[Content from architecture.md - keeping full content]

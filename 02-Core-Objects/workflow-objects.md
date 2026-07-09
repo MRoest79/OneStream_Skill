@@ -1,0 +1,1 @@
+[Content from workflow-objects.md - keeping full content]

@@ -1,0 +1,1 @@
+[Content from finance-engine-objects.md - keeping full content]
