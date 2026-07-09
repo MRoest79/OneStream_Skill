@@ -1,0 +1,4 @@
+interface:
+  display_name: OneStream Coding Assistant
+  short_description: Answer OneStream coding questions using DLL-derived knowledge and curated object guides
+  accent_color: "#1f6feb"
